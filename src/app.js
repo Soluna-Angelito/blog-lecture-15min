@@ -175,4 +175,32 @@ const onScroll = () => {
 addEventListener('scroll', () => { if (!tick) { tick = true; requestAnimationFrame(onScroll); } }, {passive: true});
 addEventListener('resize', onScroll); onScroll();
 document.documentElement.classList.add('js');
+
+/* ---------- cache ----------
+   GitHub Pages lets browsers keep this page for 10 minutes, and a tab left open keeps it for days.
+   build.py stamps VER with a hash of the page and writes the same hash to version.txt. If they differ, load the new page as ?v=<hash>. */
+const VER = '__VER__';
+if (location.hostname.endsWith('.github.io')) {
+  try {
+    if (/[?&]v=/.test(location.search)) history.replaceState(history.state, '', location.pathname + location.hash);
+    const y = sessionStorage.getItem('fresh-y'); sessionStorage.removeItem('fresh-y');
+    if (y) requestAnimationFrame(() => scrollTo({top: +y, behavior: 'instant'}));
+  } catch (e) {}
+  let busy = false;
+  const check = async () => {
+    if (busy) return; busy = true;
+    try {
+      const res = await fetch('version.txt?t=' + Date.now(), {cache: 'no-store'}), v = (await res.text()).trim();
+      if (!res.ok || !/^[0-9a-f]{16}$/.test(v) || v === VER) return;
+      const once = v + Math.floor(Date.now() / 120000); /* at most one try every two minutes */
+      if (sessionStorage.getItem('fresh') === once) return;
+      sessionStorage.setItem('fresh', once); sessionStorage.setItem('fresh-y', String(Math.round(scrollY)));
+      await fetch(location.pathname, {cache: 'reload'}); /* also replace the copy kept under the plain address */
+      location.replace(location.pathname + '?v=' + v + location.hash);
+    } catch (e) {} finally { busy = false; }
+  };
+  check();
+  addEventListener('pageshow', e => { if (e.persisted) check(); });
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) check(); });
+}
 }

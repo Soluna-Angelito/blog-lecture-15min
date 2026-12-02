@@ -1,6 +1,6 @@
 # Build one self-contained page. Fonts are subset to the characters the page uses and inlined as WOFF2.
 # usage: python -X utf8 build.py <dir holding fontTools + brotli> <output path for the wrapper-less copy>
-import sys, os, io, re, base64, json
+import sys, os, io, re, base64, json, hashlib
 sys.path.insert(0, sys.argv[1])
 from fontTools.ttLib import TTFont
 from fontTools import subset
@@ -52,6 +52,10 @@ head = ('<meta charset="utf-8">\n<meta name="viewport" content="width=device-wid
         '<meta name="robots" content="noindex,nofollow">\n<meta name="format-detection" content="telephone=no">\n'
         '<meta name="theme-color" media="(prefers-color-scheme: light)" content="#f3f5f9">\n<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#10141d">\n'
         f'<title>{title}</title>\n<link rel="icon" href="{icon}">\n')
+# cache stamp: 16 hex digits of the page's own SHA-256 (same idea as version-assets in the wedding invitation)
+ver = hashlib.sha256((head + inner).encode()).hexdigest()[:16]
+inner = inner.replace('__VER__', ver)
+open(os.path.join(here, '..', 'version.txt'), 'w', encoding='utf-8', newline='\n').write(ver + '\n')
 full = f'<!doctype html>\n<html lang="ko">\n<head>\n{head}</head>\n<body>\n{inner}</body>\n</html>\n'
 open(os.path.join(here, '..', 'index.html'), 'w', encoding='utf-8', newline='\n').write(full)
 open(sys.argv[2], 'w', encoding='utf-8', newline='\n').write(f'<title>{title}</title>\n<meta name="claude:viewport-fit-sides" content="cover">\n{inner}')

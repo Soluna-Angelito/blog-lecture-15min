@@ -156,8 +156,9 @@ h1 .swap ins{transition:opacity .4s 1s,transform .5s cubic-bezier(.2,.8,.3,1) 1s
 
 /* ---------- money ---------- */
 .lanes{margin:4px 0 26px}
-.lh,.lane{display:grid;grid-template-columns:minmax(6.2em,8.4em) repeat(5,minmax(0,1fr));align-items:center}
-.lh{margin-bottom:6px;font-size:13px;line-height:1.3;color:var(--sub);text-align:center}
+.lh,.lane{display:grid;grid-template-columns:minmax(6.2em,7.2em) repeat(5,minmax(0,1fr));align-items:center} /* em: both rows must keep the same font-size */
+.lh{margin-bottom:6px;color:var(--sub);text-align:center}
+.lh span{padding:0 4px;font-size:13px;line-height:1.3}
 .lane+.lane{margin-top:8px}
 .lane b{padding-right:8px;font-size:15.5px;line-height:1.35}
 .lane small{display:block;font-size:13px;font-weight:400;color:var(--sub)}
