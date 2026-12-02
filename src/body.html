@@ -1,0 +1,462 @@
+<svg class="defs" aria-hidden="true" focusable="false" width="0" height="0">
+<symbol id="m-caret" viewBox="0 0 16 14"><path d="M1.5 2.2C4 5.6 5.9 8.8 7.8 12.4 9.6 8.6 11.6 5.2 14.6 1.6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="m-ring" viewBox="0 0 48 48"><path d="M27 5.200C15 3.400 5.600 11.400 5 22.800 4.400 34.400 13.200 43.200 24.600 43.400 36.200 43.600 44 35.400 43.600 24.200 43.200 13.600 35.600 6.400 22.400 6.800" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" pathLength="1"/></symbol>
+<symbol id="m-x" viewBox="0 0 24 24"><path d="M5 5.500C9.400 9.600 14 14.200 19.200 19M19 5.200C14.400 9.800 9.800 14.400 5.200 19.200" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></symbol>
+<symbol id="m-o" viewBox="0 0 24 24"><path d="M13.400 3.600C7.400 2.800 3.200 7 3.400 12.400 3.600 17.800 7.800 21 12.800 20.600 17.800 20.200 21 16.400 20.600 11.400 20.200 6.600 16.600 3.800 11.200 4.200" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></symbol>
+<symbol id="m-arrow" viewBox="0 0 40 20"><path d="M2 10.600C12 9.400 24 9.800 36 10M28.500 3.500C31.400 5.800 34 8 37 10.200 34 12.200 31.400 14.400 28.800 17" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</svg>
+
+<a class="skip" href="#sum">본문으로 건너뛰기</a>
+
+<div class="page">
+<nav class="nav" id="nav" aria-label="목차">
+<a class="home" href="#top">15분 교정본</a>
+<button type="button" id="navb" aria-expanded="false" aria-controls="toc"><span id="now">목차</span><svg viewBox="0 0 16 10" aria-hidden="true"><path d="M2 2l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+<div class="toc" id="toc">
+<a href="#sum">한눈에 보기</a>
+<p>건질 것</p>
+<a href="#money">돈이 들어오는 길</a>
+<a href="#start">시작 전에 정할 것</a>
+<a href="#write">글 하나 쓰는 순서</a>
+<a href="#review">체험단과 협찬</a>
+<a href="#link">제휴 링크</a>
+<a href="#life">생활 속 글감</a>
+<p>거를 것</p>
+<a href="#risk">위험한 조언 21가지</a>
+<a href="#gap">말과 화면이 다른 곳</a>
+<p>해볼 것</p>
+<a href="#todo">체크리스트</a>
+<a href="#more">용어와 출처</a>
+</div>
+<i class="prog" id="prog" aria-hidden="true"></i>
+</nav>
+
+<div class="doc">
+<header class="hero" id="top"><div class="wrap">
+<div class="hero-t">
+<h1 aria-label="4시간 3분짜리 블로그 강의를 15분으로 줄였습니다. 건질 것만 남겼습니다."><span><span class="swap"><ins>15분</ins><del>4시간 3분</del></span>짜리</span> <span>블로그 강의,</span> <span>건질 것만 남겼습니다</span></h1>
+<p class="lead">크몽 × 케넨 라이브 「2027년에도 살아남는 블로그 수익화」(2026년 11월 30일)를 대신 보고 왔습니다. 쓸 만한 것만 골라 글 쓰는 순서로 다시 놓았고, 따라 하면 위험한 조언 21가지는 빼지 않고 표시했습니다.</p>
+</div>
+<figure class="hero-f" aria-label="강의 243분을 1분에 한 칸씩 원고지에 옮긴 그림. 홍보와 진행에 줄을 긋고, 남은 것을 일곱 묶음으로 다시 모은다.">
+<div class="steps">
+<div class="seg" id="seg" role="group" aria-label="편집 단계"><button type="button" aria-pressed="true">원본</button><button type="button" aria-pressed="false">홍보 지우기</button><button type="button" aria-pressed="false">다시 잇기</button></div>
+<p class="say" id="say" aria-live="polite"></p>
+</div>
+<div class="sheet" id="sheet" data-s="0"></div>
+<div class="legend" aria-hidden="true"><span><i class="c n"></i>내용</span><span><i class="c e"></i>사례</span><span><i class="c q"></i>질문과 답</span><span><i class="c p"></i>홍보</span><span><i class="c o"></i>진행</span></div>
+<figcaption>한 칸이 1분, 한 줄이 20분입니다. 243분 가운데 홍보가 56분, 진행이 5분이었습니다. <span class="us">성격이 섞인 구간과 묶음 배정은 우리가 어림한 것입니다.</span></figcaption>
+</figure>
+<ul class="key" aria-label="읽는 법">
+<li><b class="k1">기본 글씨</b><span>강사가 한 말을 줄인 것</span></li>
+<li><b class="k2">파란 글씨</b><span>우리가 덧붙인 말</span></li>
+<li><b><span class="uq">물결 밑줄<i>근거?</i></span></b><span>강의에서 근거를 대지 않은 주장</span></li>
+<li><b><a class="rk" href="#risk">위험 9</a></b><span>따라 하면 위험한 조언. 누르면 이유가 나옵니다</span></li>
+</ul>
+</div></header>
+
+<main>
+<section class="sec" id="sum"><div class="wrap">
+<header class="head"><h2>이 다섯 가지만<br>가져가도 됩니다</h2></header>
+<div class="row"><div class="m">
+<ol class="five">
+<li><a href="#w3">제목은 내 하루가 아니라 <span class="hl">남이 검색할 말</span>로 쓴다</a></li>
+<li><a href="#w2">조회수보다 <span class="hl">살 사람이 치는 검색어</span>가 돈이 된다</a></li>
+<li><a href="#w4">사양 말고 <span class="hl">써 본 느낌</span>, 언박싱 말고 <span class="hl">살 이유</span>를 쓴다</a></li>
+<li><a href="#w6">AI가 못 하는 건 <span class="hl">직접 겪은 것</span>. AI는 초안까지만</a></li>
+<li><a href="#life">결혼, 육아, 여행, 집에 <span class="hl">이미 쓴 돈과 찍은 사진</span>이 글감이다</a></li>
+</ol>
+</div><aside class="note"><p>4시간을 다 볼 필요는 없어요. 알맹이는 0:13~0:27과 0:36~2:21에 몰려 있고, 2:43 뒤는 대부분 판매와 문답입니다.</p></aside></div>
+<div class="two us">
+<a href="#ad"><b>강의가 말하지 않은 것</b>광고 표시입니다. 협찬, 제휴 수수료, 포인트를 받은 글은 첫머리에 밝혀야 합니다.</a>
+<a href="#risk"><b>강의가 권했지만 위험한 것</b>공무원 명의 우회, 육아휴직 소득 미루기, 지어낸 제목까지 21가지를 한데 모았습니다.</a>
+</div>
+</div></section>
+
+<div class="part" id="p1"><div class="wrap"><div class="pt"><p class="gw big" aria-label="건질 것">건질 것</p><svg class="pm" viewBox="0 0 300 100" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M172 7C96 1 20 14 8 44 -4 76 70 95 150 94 232 93 296 78 293 46 290 16 226 2 128 8"/></svg></div><p>강의에서 골라 순서를 바꾼 여섯 장</p></div></div>
+
+<section class="sec" id="money"><div class="wrap">
+<header class="head"><h2>먼저 받는 돈,<br>나중에 받는 돈</h2><p class="lead">블로그 수익은 ‘광고 받기’ 하나가 아닙니다. 무엇을 언제 받는지가 길마다 다릅니다.</p><figure class="src" data-c="1"></figure></header>
+<figure class="lanes" aria-label="체험단과 원고료는 글을 쓰기 전에 받고, 애드포스트는 글이 읽힌 뒤에, 제휴 링크는 팔린 뒤에, 숙소 제휴는 손님이 묵은 뒤에 받는다.">
+<div class="lh" aria-hidden="true"><span></span><span>쓰기 전</span><span>글 올림</span><span>읽힌 뒤</span><span>팔린 뒤</span><span>묵은 뒤</span></div>
+<div class="lane" aria-hidden="true"><b>체험단·협찬<small>물건, 식사, 숙박</small></b><i class="pay">받음</i><i class="w">글</i><i></i><i></i><i></i></div>
+<div class="lane" aria-hidden="true"><b>원고료<small>글값</small></b><i class="pay">받음</i><i class="w">글</i><i></i><i></i><i></i></div>
+<div class="lane" aria-hidden="true"><b>애드포스트<small>배너 광고비</small></b><i></i><i class="w">글</i><i class="pay">받음</i><i></i><i></i></div>
+<div class="lane" aria-hidden="true"><b>제휴 링크<small>팔린 금액의 일부</small></b><i></i><i class="w">글</i><i class="mid"></i><i class="pay">받음</i><i></i></div>
+<div class="lane" aria-hidden="true"><b>숙소 제휴<small>투숙일이 지나야 확정</small></b><i></i><i class="w">글</i><i class="mid"></i><i class="mid"></i><i class="pay">받음</i></div>
+</figure>
+<div class="row"><div class="m">
+<div class="tbl"><table><thead><tr><th>길</th><th>시작하기</th></tr></thead><tbody>
+<tr><th>체험단·협찬</th><td>가장 쉽다. 초보가 처음 받는 것</td></tr>
+<tr><th>애드포스트</th><td>쉽다. <span class="uq">액수는 조회수를 따라간다<i>근거?</i></span></td></tr>
+<tr><th>제휴 링크(CPA)</th><td>중간. 쓴 글 수에 비례한다</td></tr>
+<tr><th>원고료</th><td>검색이 잘 되는 글이 쌓인 뒤 제안이 온다</td></tr>
+<tr><th>그다음</th><td>클립(짧은 영상), 공동구매, 내 상품, 남의 블로그 대행</td></tr>
+</tbody></table></div>
+</div><aside class="note"><p>체험단으로 시작해 제휴 글을 섞고, 원고료는 기다리면 무리가 없어요.</p></aside></div>
+<p>인스타는 더 크게 벌 수 있지만 기획력이 필요하다. 블로그는 얼굴도 끼도 없이 시작할 수 있고, 여기서 익힌 제목 감각은 인스타에도 통한다. <span class="t">0:36 · 3:23 · 3:59</span></p>
+
+<h3>기대치는 화면에 찍힌 숫자로 잡는다</h3>
+<div class="row"><div class="m">
+<figure class="bars" id="bars" aria-label="강의에 나온 제휴 수익. 화면에 찍힌 금액은 19.4만 원, 59.4만 원, 35.8만 원이고 말로만 나온 금액은 월 500만 원, 월 900만 원이다.">
+<div class="bar"><span>화면 · 카톡 정보방 큐레이터, 이번 달 예상</span><i style="--v:.0216"></i><b>19.4만 원</b></div>
+<div class="bar"><span>화면 · 쿠폰 캠페인 큐레이터, 이번 달 예상</span><i style="--v:.066"></i><b>59.4만 원</b></div>
+<div class="bar"><span>화면 · 2026년 정산 합계(세후)</span><i style="--v:.0398"></i><b>35.8만 원</b></div>
+<div class="bar said"><span>말과 카톡 캡처 · 여행 제휴 수강생</span><i style="--v:.5556"></i><b>월 500만 원<em class="uq"><i>근거?</i></em></b></div>
+<div class="bar said"><span>말 · 가장 많이 번다는 수강생</span><i style="--v:1"></i><b>월 900만 원<em class="uq"><i>근거?</i></em></b></div>
+<figcaption class="t">1:01 · 2:01 · 2:56</figcaption>
+</figure>
+</div><aside class="note"><p>같은 눈금으로 그렸어요. 인터뷰한 직장인 수강생은 첫 수익까지 3개월 걸렸다고 합니다.</p></aside></div>
+</div></section>
+
+<section class="sec" id="start"><div class="wrap">
+<header class="head"><h2>첫 글을 쓰기 전에<br>세 가지만 정한다</h2><p class="lead us">강의에서는 끝나기 한 시간 전에야 나온 이야기입니다. 같은 질문이 다섯 번 나왔고 답은 거의 같았습니다.</p><figure class="src" data-c="2"></figure></header>
+
+<h3>쓰던 블로그로 할까, 새로 만들까</h3>
+<div class="row"><div class="m">
+<ul class="fork">
+<li><span>한 분야 글이 쌓여 있다</span><b>그대로 쓴다</b></li>
+<li><span>일기처럼 이것저것 썼고 방문자가 없다. 지인이 많아 불편하다</span><b>새로 만들어도 된다</b></li>
+<li><span>저품질(검색에 거의 안 나옴)에 걸렸다</span><b>개인은 새로 만든다. 회사 블로그는 두고 새 계정을 같이 쓴다</b></li>
+</ul>
+</div><aside class="note"><p>근거는 강사의 경험뿐이에요.</p></aside></div>
+<p class="t">2:59 · 3:12 · 3:26 · 3:53</p>
+
+<h3>주제는 메인 하나에 곁들이</h3>
+<ul class="dots">
+<li>하나만 고집하면 금방 포기한다. <b>메인 하나</b>에 나머지를 곁들인다.</li>
+<li>메인은 <b>광고주가 많은 분야</b>에서 고른다. 도라에몽보다 패션.</li>
+<li>결혼, 육아, 여행처럼 생활이 바뀌면 메인도 바꿔도 된다.</li>
+<li>한 주제를 꾸준히 쓰면 검색에서 유리하지만(C-Rank) <span class="uq">예전만큼은 아니다<i>근거?</i></span></li>
+<li>무엇을 고를지는 직업, 취미, 관심사, 앞으로의 계획으로 정한다.</li>
+</ul>
+<p class="t">0:25 · 2:12 · 3:43</p>
+
+<h3>소개란에 메일이 없으면 제안도 못 온다</h3>
+<p>블로그가 자라면 체험단 사이트보다 업체의 메일이 먼저 온다. 들어오자마자 무엇을 다루는 블로그인지 보여야 광고주가 맡긴다. 소개란은 이 순서로 쓴다.</p>
+<figure class="intro">
+<ol><li><b>누구인지</b>결혼 준비하는 30대 직장인입니다.</li><li><b>잘 쓰는 분야</b>웨딩홀 견적과 신혼 가전 글을 씁니다.</li><li><b>협업 가능한 분야</b>협업: 웨딩, 리빙, 여행</li><li><b>메일 주소</b>myblog@example.com</li></ol>
+<figcaption class="us">오른쪽 문장은 우리가 지어낸 예시입니다.</figcaption>
+</figure>
+<p class="t">1:43 · 2:09</p>
+
+<div class="pair">
+<div><h3>진단받은 블로그 세 곳의 공통 실수</h3>
+<ul class="marks no">
+<li>방문자는 있는데 링크가 하나도 없다. 그래서 수익이 0원</li>
+<li>제목이 “11월 소비 기록”처럼 나만 아는 말이다</li>
+<li>다이소, 간식, 정수기가 섞여 무슨 블로그인지 알 수 없다</li>
+<li>협업을 원하는데 소개란에 연락처가 없다</li>
+</ul><p class="t">1:36 · 1:41 · 2:08</p></div>
+<div><h3>신경 쓰지 않아도 된다는 것</h3>
+<ul class="marks ok">
+<li><span class="uq">발행 시간과 주기<i>근거?</i></span></li>
+<li>방문자 수가 오르내리는 것</li>
+<li><span class="uq">사설 ‘블로그 지수’ 등급<i>근거?</i></span></li>
+<li><span class="uq">링크를 넣으면 무조건 저품질이라는 소문<i>근거?</i></span></li>
+</ul><p class="t">0:13 · 0:16 · 2:20 · 3:39</p></div>
+</div>
+</div></section>
+
+<section class="sec" id="write"><div class="wrap">
+<header class="head"><h2>글 하나가<br>완성되는 순서</h2><p class="lead us">강의에서는 제목과 검색어 사이에 판매와 체험단, 제휴 이야기가 끼어 있었고, AI 이야기는 여섯 조각으로 흩어져 있었습니다. 실제로 글을 쓰는 순서대로 이었습니다.</p><figure class="src" data-c="3"></figure></header>
+<ol class="flow">
+
+<li id="w1"><h3>검색형인지 추천형인지 먼저 정한다</h3>
+<div class="vs2">
+<div><h4>검색형</h4><dl><dt>누가 보나</dt><dd>그 말을 검색한 사람</dd><dt>제목</dt><dd>검색어를 넣는다</dd><dt>앞에 둘 것</dt><dd>치수, 가격 같은 답</dd></dl><p class="say2">“14인치 노트북 가방 추천 크기 사이즈 백팩 비교 몇 cm인지 재봄”</p></div>
+<div><h4>추천형 <small>홈피드</small></h4><dl><dt>누가 보나</dt><dd>검색하지 않은 사람에게도 뜬다</dd><dt>제목</dt><dd>핵심 단어를 뺀다</dd><dt>앞에 둘 것</dt><dd>궁금한 장면</dd></dl><p class="say2">“줄 서서 사 먹는다는 그것”</p></div>
+</div>
+<div class="row"><div class="m">
+<p>둘 다 써야 한다고 한다. <span class="t">0:37 · 3:14</span></p>
+</div><aside class="note"><p>추천형은 자극을 높이다 거짓이 되기 쉬워요. 검색형부터 익히는 편이 안전합니다. <a class="rk" href="#r9">위험 9</a></p></aside></div></li>
+
+<li id="w2"><h3>살 사람이 치는 검색어를 고른다</h3>
+<ul class="dots">
+<li>인강을 판다면 “농협 연봉”은 관심만 있는 사람, “농협 면접학원”은 살 생각이 있는 사람.</li>
+<li>출장 호텔은 지역명 + 가성비 호텔, 호캉스는 “서울 호캉스 호텔 추천”.</li>
+<li>가전과 가구는 쇼핑 탭보다 블로그 후기가 위에 뜨는 “[제품명] 추천”을 고른다.</li>
+<li>자동완성에서는 <b>내 물건과 맞는 말만</b> 고른다. 조회수 욕심에 엉뚱한 말을 섞지 않는다.</li>
+</ul>
+<div class="quiz"><p><b>천연 가습기를 소개한다면 어떤 검색어를 잡을까요?</b> 강의에 나온 예입니다.</p>
+<div class="pick" id="kw" role="group" aria-label="검색어 고르기"></div>
+<p class="out" id="kw-out" aria-live="polite">하나를 눌러 보세요. 답은 ‘천연 가습기 추천’입니다.</p></div>
+<p class="t">1:05 · 1:09 · 1:11</p></li>
+
+<li id="w3"><h3>제목에서 나를 빼고 검색어를 넣는다</h3>
+<p class="us">강사가 화면과 말로 고쳐 보인 제목입니다.</p>
+<ul class="fix">
+<li><p class="gw no" aria-label="고치기 전 제목: 오늘 가방을 샀다">오늘 가방을 샀다</p><p class="gw ok" aria-label="고친 제목: 노트북 가방 추천">노트북 가방 추천</p></li>
+<li><p class="gw no" aria-label="고치기 전 제목: 11월 소비 기록">11월 소비 기록</p><p class="gw ok" aria-label="고친 제목: 트렌치코트 추천">트렌치코트 추천</p></li>
+<li><p class="gw no" aria-label="고치기 전 제목: 우리 애기가 분유 거부를 해서 너무 빡친다">우리 애기가 분유 거부를 해서 너무 빡친다</p><p class="gw ok" aria-label="고친 제목: 분유 거부 증상, 수유 거부 시기, 극복과 대처법">분유 거부 증상, 수유 거부 시기, 극복과 대처법</p></li>
+<li><p class="gw no" aria-label="고치기 전 제목: 가게 이름, 별표, 웨이팅 메뉴 꿀팁">(가게 이름) ★ 웨이팅 메뉴 꿀팁</p><p class="gw ok" aria-label="고친 제목: 영등포역 3번 출구 맛집">영등포역 3번 출구 맛집</p></li>
+</ul>
+<div class="row"><div class="m">
+<p>추천형 제목의 단서는 여섯 개라는데 강의에서 공개한 건 둘이다. <b>희소성</b>(“곧 단종이래요”)과 <b>주어 빼기</b>(“줄 서서 사 먹는다는 그것”). 나머지 넷은 책으로 미뤘다. <span class="t">0:24 · 0:45 · 1:38 · 1:51 · 2:11</span></p>
+</div><aside class="note"><p>둘 다 사실일 때만 쓰세요. 강사가 든 본보기에는 지어낸 것이 있었어요. <a class="rk" href="#r9">위험 9</a></p></aside></div></li>
+
+<li id="w4"><h3>링크보다 살 이유를 먼저 쓴다</h3>
+<ul class="dots">
+<li><b>링크만 넣으면 안 팔린다.</b> 읽는 사람이 설득될 점을 먼저 준다.</li>
+<li><b>언박싱은 뺀다.</b> 택배 뜯는 장면은 아무도 궁금해하지 않는다.</li>
+<li><b>선입견부터 푼다.</b> 아기침대라면 “오래 못 쓴다”는 걱정부터.</li>
+<li><b>사양 대신 체감.</b> “400W” 말고 “한 번 충전하면 3일은 써요”.</li>
+<li>옷이라면 검색어, 착용 사진 여러 장, 코디, 할인 안내와 링크 순서로.</li>
+</ul>
+<div class="row"><div class="m">
+<p>안 써 본 물건은 써 봤다고 쓰지 않는다. <b>사려고 알아보니 지금 세일 중이더라</b>는 소식으로 쓴다. <span class="t">1:04 · 1:40 · 1:52 · 1:54</span></p>
+</div><aside class="note"><p>가격, 할인, 기한은 사실만 쓰세요. <a class="rk" href="#r10">위험 10</a> <a class="rk" href="#r11">위험 11</a></p></aside></div></li>
+
+<li id="w5"><h3>사진은 몸을 움직여 찍는다</h3>
+<div class="row"><div class="m">
+<ul class="dots">
+<li>제자리에서 여러 장 말고 <b>각도를 바꿔 가며</b>, 휴대폰 <b>인물 모드</b>로 찍는다.</li>
+<li>여행, 육아, 맛집은 직접 찍은 사진을 쓴다. 아이는 손, 발, 뒷모습이면 된다.</li>
+<li>돈 이야기는 통장과 현금을 직접 찍는다. AI 그림은 찍을 수 없는 주제에만 쓴다.</li>
+</ul>
+</div><aside class="note"><p>사진이 없을 때의 요령은 따라 하지 마세요. <a class="rk" href="#r12">위험 12</a> <a class="rk" href="#r13">위험 13</a> <a class="rk" href="#r21">위험 21</a></p></aside></div>
+<p class="t">0:53 · 2:03</p></li>
+
+<li id="w6"><h3>AI는 초안까지, 발행은 손으로</h3>
+<div class="row"><div class="m">
+<ol class="nums">
+<li>아기를 안고, 설거지를 하며 챗GPT에 <b>겪은 일을 말로 푼다.</b></li>
+<li>다 말한 뒤 블로그 원고로 바꾸라고 시킨다.</li>
+<li><b>경험과 사실은 직접 고친다.</b> AI는 식당에 없는 메뉴도 지어낸다.</li>
+<li>메모장(txt)을 거쳐 <b>서식을 지우고</b> 붙여 넣는다.</li>
+<li>글감 찾기와 상품 자료 조사도 맡길 수 있다.</li>
+<li><b>발행은 손으로 한다.</b> 자동 로그인, 자동 발행은 네이버 모든 서비스가 영구 제한될 수 있다.</li>
+</ol>
+</div><aside class="note"><p>약과 건강 정보는 AI 답을 그대로 옮기지 마세요. <a class="rk" href="#r15">위험 15</a> <a class="rk" href="#r16">위험 16</a> <a class="rk" href="#r17">위험 17</a></p></aside></div>
+<p class="t">0:20 · 0:22 · 2:17 · 3:09</p></li>
+
+<li id="w7"><h3>걸리는 시간은 단계로 나눠 잰다</h3>
+<ul class="dots">
+<li>두 시간, 네 시간 걸린다고만 하지 말고 <b>자료 조사 30분, 글쓰기 30분, 사진 찾기 20분</b>처럼 나눠 잰다. 그래야 단계마다 줄일 방법이 나온다.</li>
+<li>지하철에서는 사진을 먼저 올려 틀을 잡고, 차에서는 말로 쓴다.</li>
+<li><b>검색어를 먼저 찾고 그 장소에 간다.</b> 점심에 찍고 저녁에 쓴다.</li>
+</ul>
+<p class="t">2:15 · 2:52</p></li>
+
+<li id="ad" class="ours"><h3>올리기 전에 광고 표시</h3>
+<p>강의 4시간 동안 한 번도 나오지 않은 이야기라 우리가 끼워 넣었습니다. 정작 강사 본인의 글에는 표시가 있었습니다.</p>
+<ul class="dots">
+<li>물건, 돈, 포인트, 수수료를 받았다면 <b>제목이나 글 첫 부분</b>에 알린다. 팔려야 받는 제휴 수수료도 해당한다.</li>
+<li>첫 부분에 쓸 때는 본문보다 글자를 크게 하거나 색을 달리한다.</li>
+<li>“소정의 수수료를 지급받을 수 있음” 같은 흐린 표현은 인정되지 않는다.</li>
+</ul>
+<div class="adlab" aria-hidden="true">
+<div class="post"><div class="ad">이 글은 ○○에서 제품을 받아 쓴 광고입니다</div><i></i><i></i><i></i><b><svg viewBox="0 0 24 24"><use href="#m-o"/></svg>첫머리에, 눈에 띄게</b></div>
+<div class="post"><i></i><i></i><i></i><div class="ad lost">소정의 수수료를 지급받을 수 있음</div><b><svg viewBox="0 0 24 24"><use href="#m-x"/></svg>끝에 작게, 흐린 말로</b></div>
+</div>
+<p class="ref">공정거래위원회 추천·보증 심사지침(2024년 12월 1일 시행)의 요지입니다. <a href="https://biz.sbs.co.kr/amp/article/20000201807">SBS Biz</a>, <a href="https://news.mtn.co.kr/news-detail/2024112813355447139/share-modal">머니투데이방송</a> 보도로 확인했고, 최신 지침은 공정위에서 다시 확인하세요.</p></li>
+</ol>
+</div></section>
+
+<section class="sec" id="review"><div class="wrap">
+<header class="head"><h2>54명이 신청해<br>3명을 뽑는다</h2><p class="lead">강의 화면에 나온 체험단 공고 하나의 숫자입니다. 체험단 사이트는 100곳이 넘어 지원은 쉽지만 다 뽑히지는 않습니다.</p><figure class="src" data-c="4"></figure></header>
+<figure class="lot" id="lot" role="img" aria-label="신청 54명을 한 칸씩 그리고 뽑힌 3명에 동그라미를 친 그림"></figure>
+
+<h3>뽑히는 사람이 하는 네 가지</h3>
+<div class="row"><div class="m">
+<ol class="nums">
+<li><b>2주 동안 글 6개</b>를 쓴다. <span class="uq">그러면 100% 선정된다고 한다<i>근거?</i></span></li>
+<li><b>집 근처 조용한 카페</b>부터 지원한다. 100만 원짜리 유모차는 나중에.</li>
+<li>“신청합니다” 대신 <b>근거 한 줄</b>을 적는다. 화면에 나온 예는 “과거 같은 소재의 글을 작성해서 매출 발생 및 덧글이 다수 달렸습니다.”</li>
+<li>사진을 잘 찍어 둔다. 같은 휴대폰이라도 선정률이 달라진다.</li>
+</ol>
+</div><aside class="note"><p>적는 실적은 사실이어야 해요.</p></aside></div>
+<p class="t">0:53 · 0:55 · 0:57</p>
+
+<h3>받은 체험단을 써먹는 법</h3>
+<ul class="dots">
+<li><b>여행</b> 갈 지역에 30곳쯤 지원하면 5곳쯤 선정된다. 그걸 일정에 끼운다. 강사가 대학생 때 제주에 다녀온 방법.</li>
+<li>맛집 체험단만 하면 방문자도 수익도 줄어든다. 다른 글을 같이 쓴다.</li>
+<li><b>얼굴 없이</b>도 된다. 모자이크하고 업체의 모델 사진을 쓴다. 얼굴이 꼭 필요한 광고주는 미리 말해 준다.</li>
+</ul>
+<p class="t">0:52 · 3:35 · 3:43</p>
+
+<h3>기다리지 말고 먼저 제안한다</h3>
+<ul class="dots">
+<li><b>해외 호텔</b> 여행 글과 링크 수익을 근거로, AI로 번역한 제안서를 보낸다. <span class="uq">빈 객실이나 업그레이드를 받을 수 있다<i>근거?</i></span></li>
+<li><b>동네 가게</b> 체험단에서 만난 사장님의 블로그를 월 고정비를 받고 대신 운영한다.</li>
+<li><b>원고료</b> 검색이 잘 되는 제휴 글이 쌓이면 광고주가 먼저 제안하기도 한다.</li>
+</ul>
+<p class="t">0:31 · 1:32 · 1:34 · 3:23</p>
+
+<h3>광고비를 떼이지 않으려면</h3>
+<ul class="dots">
+<li>오픈카톡으로 온 광고주는 <b>업체명과 명함</b>을 받아 주소와 전화를 확인한다.</li>
+<li>떼먹는 쪽은 대개 중간 대행사다. 떼였다면 대행사를 조르지 말고 <b>브랜드에 직접</b> 연락한다.</li>
+</ul>
+<p class="t">2:33</p>
+
+<h3>화면에 보인 체험단 사이트</h3>
+<div class="row"><div class="m">
+<ul class="chips"><li>revu.net</li><li>dinnerqueen.net</li><li>reviewnote.co.kr</li><li>reviewplace.co.kr</li><li>mrblog.net</li><li>seoulouba.co.kr</li><li>ringble.co.kr</li><li>supermembers.co.kr</li></ul>
+</div><aside class="note"><p>흐린 화면에서 읽은 주소예요. 들어가서 철자를 확인하세요.</p></aside></div>
+</div></section>
+
+<section class="sec" id="link"><div class="wrap">
+<header class="head"><h2>내 링크로 팔려야<br>돈이 된다</h2><p class="lead">제휴 사이트에서 발급받은 링크만 수수료가 생깁니다. 그냥 붙인 링크는 0원입니다.</p><figure class="src" data-c="5"></figure></header>
+<div class="row"><div class="m">
+<ul class="dots">
+<li>그 사이트에서 사지 않았어도 링크는 넣을 수 있다.</li>
+<li>사이트마다 강한 상품이 다르니 여러 곳에 가입한다. 귀찮으면 한 곳에 집중한다.</li>
+</ul>
+</div><aside class="note"><p>거기서 산 것처럼 쓰면 안 돼요. 수수료를 받는 글이니 광고 표시도 필요합니다.</p></aside></div>
+<p class="t">0:58 · 3:13 · 3:21</p>
+
+<h3>수수료는 생각보다 작다</h3>
+<p><span class="uq">보통 3~5%라고 한다<i>근거?</i></span> 그래서 많이, 비싼 것을 팔아야 한다. <span class="us">아래 비율은 강의 화면에 찍힌 값과 강사가 말한 값입니다.</span></p>
+<div class="row"><div class="m">
+<div class="calc" id="calc">
+<div class="dial"><label for="c-p">물건값</label><input type="range" id="c-p" min="1" max="100" value="30"><output id="c-po" for="c-p"></output></div>
+<div class="dial"><label for="c-n">팔린 건수</label><input type="range" id="c-n" min="1" max="50" value="5"><output id="c-no" for="c-n"></output></div>
+<div class="pick" id="c-r" role="group" aria-label="수수료율"></div>
+<p class="sum"><span>내가 받는 돈</span><b id="c-out" aria-live="polite">45,000원</b><small id="c-say">30만 원 × 5건 × 3%</small></p>
+</div>
+</div><aside class="note"><p>카카오 9%는 말로만 나왔고, 다른 값도 지금은 다를 수 있어요.</p></aside></div>
+<p class="t">1:02 · 1:55 · 3:21</p>
+
+<h3>어디서 링크를 받나</h3>
+<div class="tbl"><table><tbody>
+<tr><th>여행</th><td>마이리얼트립(수수료가 낮은 편이고 그중 투어가 높다), 여기어때, 세시간전, 아고다, 트립닷컴</td></tr>
+<tr><th>패션</th><td>29CM 큐레이터, 무신사 큐레이터, W컨셉, 지그재그, 에이블리</td></tr>
+<tr><th>쇼핑</th><td>네이버 쇼핑커넥트, 카카오 선물하기, 쿠팡 파트너스</td></tr>
+<tr><th>동네 업체</th><td>사장님과 1:1 제휴</td></tr>
+</tbody></table></div>
+<ul class="dots">
+<li><span class="uq">마이리얼트립은 12월 중순까지 가입이 막혀 있다고 한다<i>근거?</i></span></li>
+<li>쿠팡은 저품질에 걸리지는 않지만 그냥 쓰면 안 된다고만 하고, 방법은 책으로 미뤘다.</li>
+</ul>
+<p class="t">1:02 · 1:38 · 3:37 · 3:44</p>
+
+<h3>이미 결제한 업체에 먼저 물어본다</h3>
+<div class="row"><div class="m">
+<ul class="dots">
+<li>“광고비를 주세요”가 아니라 <b>“수익이 나면 돈을 주세요”</b>라고 제안한다. 선불이 아니라서 사장님이 반긴다고 한다.</li>
+<li><b>짝꿍할인</b> 결제한 웨딩 업체를 ‘업체명 + 짝꿍할인’으로 검색해 소개 제도가 있는지 본다. 있으면 한 명 소개할 때 얼마인지 묻는다.</li>
+</ul>
+</div><aside class="note"><p>소개비를 받고 쓰는 글에도 광고 표시가 필요해요.</p></aside></div>
+<p class="t">0:59 · 1:56 · 1:58</p>
+</div></section>
+
+<section class="sec" id="life"><div class="wrap">
+<header class="head"><h2>쓴 돈과 찍은 사진이<br>글감이다</h2><p class="lead">새로 사거나 어디를 가지 않아도 됩니다. <span class="us">지금 해당하는 것만 골라 읽으세요.</span></p><figure class="src" data-c="6"></figure></header>
+<p class="jump"><a href="#l1">결혼 준비</a><a href="#l2">육아</a><a href="#l3">집</a><a href="#l4">여행</a><a href="#l5">사진첩</a></p>
+
+<h3 id="l1">결혼 준비</h3>
+<div class="row"><div class="m">
+<ul class="dots">
+<li><b>웨딩홀을 구할 때부터</b> 쓴다.</li>
+<li><b>견적글</b> 대기실, 홀, 음식 사진에 하객 수, 주차, 식대에 포함된 것을 짧게 적는다.</li>
+<li><b>제목</b> 지역 + 홀 이름 + 견적, 식대, 주차 + 연도.</li>
+<li><b>협찬 찾는 곳</b> 위위유, 알쓸신부.zip, 혀니웨딩(네이버 카페), 웨딩스푼, 투잡커넥트. 스냅, 부케, 예복, 청첩장까지 있다.</li>
+<li><b>다이렉트결혼준비</b> 글, 카페, SNS 활동에 포인트를 준다. <a class="rk" href="#r19">위험 19</a></li>
+<li>결혼 뒤에는 가전, 가구, 여행으로 옮기고 예복과 반지는 1:1 제휴로 쓴다.</li>
+</ul>
+</div><aside class="note"><p>다이렉트결혼준비는 현금이 아니라 포인트를 줘요. 강사는 이 업체에서 1억 넘게 벌었다고 말했으니 중립적인 소개는 아닙니다. 약관부터 보세요.</p></aside></div>
+<p class="t">1:16 · 1:21 · 1:26 · 1:28 · 3:40</p>
+
+<h3 id="l2">육아</h3>
+<ul class="dots">
+<li>감성 일기 대신 <b>다른 엄마가 검색할 질문</b>을 쓴다.</li>
+<li>육아 협찬은 원고료 없이 조건만 많다. <b>리빙과 가전을 같이</b> 써야 돈이 된다.</li>
+<li><b>국민템에 링크</b>를 건다. 옷이나 손수건처럼 취향을 타는 건 안 팔린다.</li>
+<li>아이가 어리면 리빙과 육아, 크면 나들이와 숙소로 넓힌다.</li>
+</ul>
+<dl class="kinds">
+<div><dt>정보</dt><dd>출산휴가 수당, 육아휴직 기간, 임신 초기 증상, 배란테스트기, 배란초음파, 백일해 주사, 원더윅스</dd></div>
+<div><dt>용품</dt><dd>기저귀, 휴대용 유모차, 하이체어, 아기띠, 분유포트, 젖병세척기, 브레짜</dd></div>
+<div><dt>육아 + 리빙</dt><dd>아기침대, 책장, 수납장, 베이비룸, 소파, 바닥매트, 병풍</dd></div>
+</dl>
+<p class="t">1:46 · 1:47 · 1:49 · 3:54</p>
+
+<h3 id="l3">집</h3>
+<ul class="dots">
+<li>인테리어 소품, 조명과 커튼, 정리와 청소, 식물, 가구와 가전의 크기와 사용 팁, 계절 장식과 향.</li>
+<li>제품 소개보다 <b>설치하며 헤맨 이야기</b>가 낫다.</li>
+</ul>
+<p class="t">1:51</p>
+
+<h3 id="l4">여행</h3>
+<p>사진을 네 갈래로 나누면 여행 한 번으로 글이 여러 편 나온다.</p>
+<dl class="kinds four">
+<div><dt>통신</dt><dd>로밍, 유심, 이심</dd></div>
+<div><dt>숙소</dt><dd>지역별 호텔, 풀빌라 할인</dd></div>
+<div><dt>놀거리</dt><dd>입장료 할인, 체험 예약</dd></div>
+<div><dt>교통</dt><dd>항공권, 기차, 공항 이용</dd></div>
+</dl>
+<p>강사의 바티칸 투어 글은 광고 표시, 궁금하게 하는 한 줄, 무엇을 알려 줄지, 장점, 링크 바로 앞의 권유 순서였다. <a class="rk" href="#r14">위험 14</a> <span class="t">1:59 · 2:00</span></p>
+
+<h3 id="l5">휴대폰 사진첩</h3>
+<div class="row"><div class="m">
+<ul class="album">
+<li><svg class="pic" viewBox="0 0 40 40" aria-hidden="true"><path d="M15 7.500l5 7 5-7M15 7.500 5 17.500l4 4.500 6-5M25 7.500l10 10-4 4.500-6-5M15 17v5h10v-5M15 22 9 35.500h22L25 22M20 14.500 18.200 25M20 14.500l3 7.500"/></svg><b>한복 피팅 사진</b><span>짝꿍할인 소개 글</span></li>
+<li><svg class="pic" viewBox="0 0 40 40" aria-hidden="true"><path d="M6 11v23M6 25h28v9M34 25v-2.500c0-2-1.500-3.500-3.500-3.500H18M9.500 19h6.500c1 0 1.500.500 1.500 1.500V25h-9.500v-4.500c0-1 .500-1.500 1.500-1.500zM6 30h28"/></svg><b>숙소 사진</b><span>숙소와 티켓 링크 글</span></li>
+<li><svg class="pic" viewBox="0 0 40 40" aria-hidden="true"><path d="M3 34h34M6 34V15h9v19M19 34V8h12v26M9 19.500h3M9 24.500h3M9 29.500h3M22.500 13h5M22.500 18h5M22.500 23h5M22.500 28h5"/></svg><b>여행지 길거리 사진</b><span>렌터카, 날씨, 이심 정보글</span></li>
+<li><svg class="pic" viewBox="0 0 40 40" aria-hidden="true"><path d="M7 10v25M33 10v25M7 14.500h26M7 28.500h26M12.200 14.500v14M17.400 14.500v14M22.600 14.500v14M27.800 14.500v14M7 32h26"/></svg><b>아기침대 사진</b><span>선입견을 푸는 판매글 <a class="rk" href="#r11">위험 11</a></span></li>
+<li><svg class="pic" viewBox="0 0 40 40" aria-hidden="true"><path d="M26.500 5 17 21M11.500 19.500l10 5-4.500 10.500-11-5.500zM9.500 24.500l10 5M31 18v8M27 22h8M32.500 8v4M30.500 10h4"/></svg><b>가사도우미를 쓴 날</b><span>어질러진 집과 깨끗한 집 사진으로 쓰는 후기</span></li>
+</ul>
+</div><aside class="note"><p>청소 전후 사진은 같은 집의 전후인 것처럼 꾸미지 마세요.</p></aside></div>
+<p class="t">1:57 · 1:59 · 2:06</p>
+</div></section>
+
+<div class="part" id="p2"><div class="wrap"><div class="pt"><p class="gw big" aria-label="거를 것">거를 것</p><svg class="pm" viewBox="0 0 300 100" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M4 54C60 44 120 60 190 48 220 43 250 46 268 50 286 54 296 40 286 30 276 20 262 34 272 50 280 62 290 70 298 76"/></svg></div><p>따라 하기 전에 멈출 조언과 어긋난 숫자</p></div></div>
+
+<section class="sec" id="risk"><div class="wrap">
+<header class="head"><h2>따라 하기 전에<br>멈출 21가지</h2><p class="lead us">강사가 한 말을 빼거나 누그러뜨리지 않았습니다. 파란 글씨가 걸리는 점이고, 나머지는 강의에 나온 말입니다. 판단은 우리가 합니다.</p><figure class="src" data-c="7"></figure></header>
+<p class="jump" id="rj"></p>
+<div id="rl"></div>
+<p class="us end">법과 관련된 내용은 2026년 12월에 찾아본 요지입니다. 실제로 해당되면 소속 기관, 고용센터, 세무서, 변호사에게 확인하세요. 무엇이든 대가를 받은 글이면 <a href="#ad">광고 표시</a>가 먼저입니다.</p>
+</div></section>
+
+<section class="sec" id="gap"><div class="wrap">
+<header class="head"><h2>들은 말과<br>화면에 찍힌 것</h2><p class="lead us">같은 순간에 말과 슬라이드가 달랐던 곳이 많습니다. 말끼리 어긋난 것까지 37건 가운데 큰 것만 골랐습니다.</p></header>
+<ul class="gap" id="vs"></ul>
+<div class="pair us">
+<div><h3>믿을 만한 것</h3><p>생활에서 글감을 찾아 돈으로 잇는 감각은 진짜입니다. 제목, 검색어, 판매글, 글감은 그대로 써 볼 만합니다.</p></div>
+<div><h3>걸러 들을 것</h3><p>숫자는 부풀려져 있고, 법과 세금은 편법 쪽으로 답합니다. 이해관계가 있는 업체를 중립처럼 소개합니다. 알고리즘 이야기는 대부분 근거를 대지 않았습니다.</p></div>
+</div>
+</div></section>
+
+<div class="part" id="p3"><div class="wrap"><div class="pt"><p class="gw big" aria-label="해볼 것">해볼 것</p><svg class="pm" viewBox="0 0 60 60" aria-hidden="true"><path pathLength="1" d="M6 32C12 38 17 45 22 53 30 34 42 18 56 6"/></svg></div><p>강의 내용으로 엮은 첫 한 달</p></div></div>
+
+<section class="sec" id="todo"><div class="wrap">
+<header class="head"><h2>이제 해볼 차례</h2><p class="lead us">강의 내용에 겸업 규정 확인과 광고 표시를 더해 우리가 엮은 순서입니다. 체크는 이 기기에만 저장됩니다.</p></header>
+<div class="count" id="count" aria-hidden="true"></div>
+<p class="cnt" id="cnt" aria-live="polite"></p>
+<div id="list"></div>
+</div></section>
+
+<section class="sec" id="more"><div class="wrap">
+<header class="head"><h2>용어와 출처</h2></header>
+<dl class="gl">
+<div><dt>검색형 / 추천형</dt><dd>검색해서 들어오는 글 / 네이버 첫 화면(홈피드)에 떠서 들어오는 글</dd></div>
+<div><dt>C-Rank</dt><dd>한 주제를 꾸준히 쓴 블로그를 우대하는 네이버의 기준</dd></div>
+<div><dt>저품질</dt><dd>글이 검색에 거의 안 나오는 상태를 부르는 비공식 말</dd></div>
+<div><dt>애드포스트</dt><dd>네이버 블로그의 배너 광고 수익</dd></div>
+<div><dt>체험단 / 원고료</dt><dd>물건이나 서비스를 받고 쓰는 글 / 돈을 받고 쓰는 글</dd></div>
+<div><dt>제휴(CPA)</dt><dd>내 링크로 팔리면 수수료를 받는 방식</dd></div>
+<div><dt>클립</dt><dd>네이버의 짧은 영상</dd></div>
+<div><dt>쇼핑커넥트</dt><dd>네이버의 상품 제휴 링크</dd></div>
+</dl>
+<details class="tt"><summary>강의 243분 시간표</summary>
+<div class="tbl"><table id="tt"><thead><tr><th>시간</th><th>무슨 이야기</th><th>성격</th></tr></thead><tbody></tbody></table></div>
+<p class="ref">내용 105분, 질문과 답 46분, 사례 31분, 홍보 56분, 진행 5분. 섞인 구간은 어림해 나눴고, 짧게 섞인 홍보까지 합치면 홍보와 진행은 73분쯤입니다.</p></details>
+<h3>찾아본 자료</h3>
+<ul class="ref src-l">
+<li>광고 표시: <a href="https://biz.sbs.co.kr/amp/article/20000201807">SBS Biz, 광고 블로그 제목에 표시 의무</a>, <a href="https://news.mtn.co.kr/news-detail/2024112813355447139/share-modal">머니투데이방송, 협찬 네이버 블로그 표시 강화</a></li>
+<li>공무원 겸직: <a href="https://www.mpm.go.kr/mpm/info/infoService/BizService06">인사혁신처, 영리업무 금지 및 겸직허가 제도</a>, <a href="https://www.newsis.com/view/NISX20250423_0003150089">뉴시스, 중앙부처 공무원 겸직 현황</a></li>
+<li>육아휴직 중 소득: <a href="https://mobile.newsis.com/view/NISX20220819_0001983776">뉴시스, 육아휴직 중 부업</a></li>
+<li>저작권: <a href="https://korea.legal/wiki/%ec%a0%80%ec%9e%91%ea%b6%8c%eb%b2%95-%ec%a0%9c140%ec%a1%b0/">저작권법 제140조</a></li>
+<li>의료 후기: <a href="https://medicaltimes.com/Mobile/News/NewsView.html?ID=1163087">메디칼타임즈, 체험단 모집 의료광고</a></li>
+<li>협찬 세금: <a href="https://taxdelight.co.kr/blog/14552/">세무회계 환희, 협찬과 광고 수입</a></li>
+</ul>
+<p class="ref">위 자료는 2026년 12월 2일에 열어 확인했습니다. 이 페이지는 강의의 녹취(음성 인식)와 슬라이드 221장을 대조해 만들었고, 이름이 불확실한 것은 뺐습니다.</p>
+<p class="ref">글꼴은 마루 부리, Wanted Sans, 히조이체 HEEJOY입니다. 이 페이지에는 네이버에서 제공한 마루 부리 글꼴이 적용되어 있습니다.</p>
+</div></section>
+</main>
+<footer class="foot"><div class="wrap"><p class="bye"><svg viewBox="0 0 16 14" aria-hidden="true"><use href="#m-caret"/></svg>여기까지 15분쯤 걸렸을 거예요. 영상으로 봤다면 4시간 3분이었습니다.</p></div></footer>
+</div>
+</div>
